@@ -13,6 +13,7 @@ A aplicação consiste em uma forma virtual e simples, de realizar a técnica de
 1. Assim que a ideia for escrita o sistema deve armazenar no banco de dados.
 1. Assim que uma ideia for alterado o sistema deve atualizar o banco de dados.
 1. Assim que o texto da ideia for apagado por completo, a mesma deverá ser invalidada.
+1. Usuários podem continuar as ideias de rodadas anteriores.
 1. Usuário ao sair do brainstorming durante a execução poderá retornar utilizando o código gerado pelo sistema.
 1. Usuário Admin poderá interromper a execução do brainstorming e escolher entre retomar ou parar.
 1. Ao finalizar o brainstorming o sistema deverá gerar um arquivo para download com as ideias geradas.
